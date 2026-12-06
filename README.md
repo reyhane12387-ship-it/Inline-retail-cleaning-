@@ -1,4 +1,4 @@
-# Inline-retail-cleaning-
+# Online-retail-cleaning-
 Cleaning a messy retail dataset in SQL Server: duplicates, missing values, country names and cancelled invoices
 
 # Online Retail II Data Cleaning (SQL Server / T-SQL)
